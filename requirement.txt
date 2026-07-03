@@ -1,0 +1,7 @@
+Given an employee name,
+
+Your program should display:
+
+Employee Name
+Salary
+Employee Found / Not Found
